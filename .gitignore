@@ -1,0 +1,36 @@
+# PyCharm
+.idea/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Dataset
+data/
+
+# Trained models
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# Credentials
+.env
+kaggle.json
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
