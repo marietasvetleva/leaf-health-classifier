@@ -1,0 +1,9 @@
+{
+    "threshold": 0.44,
+    "image_height": 256,
+    "image_width": 384,
+    "class_mapping": {
+        "0": "healthy",
+        "1": "diseased"
+    }
+}
