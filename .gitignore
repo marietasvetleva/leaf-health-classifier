@@ -15,7 +15,8 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Dataset
-data/
+Data/*
+!Data/dataset_splits.csv
 *.zip
 
 # Trained models
@@ -35,3 +36,5 @@ kaggle.json
 # Temporary files
 *.log
 *.tmp
+
+!Models/final_cnn.keras
